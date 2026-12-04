@@ -1,0 +1,927 @@
+[
+  {
+    "subject": "Battery",
+    "datamodelname": "BatteryStatus",
+    "description": "Represent a status for a physical battery."
+  },
+  {
+    "subject": "Battery",
+    "datamodelname": "Battery",
+    "description": "Represent a physical battery with its hardware specifications"
+  },
+  {
+    "subject": "Battery",
+    "datamodelname": "StorageBatteryDevice",
+    "description": "The storage battery device data model is intended to describe the technical characteristics of the battery and the charging and discharging conditions of the energy."
+  },
+  {
+    "subject": "Battery",
+    "datamodelname": "StorageBatteryMeasurement",
+    "description": "Storage Battery Observed Data Model is intended to measure the remaining energy capacity in a battery, which can be redistributed in the form of electrical energy. These functions apply from a source which depends on the type of battery (reference to the attribute 'batteryType' of the Data Model StorageBatteryDevice )."
+  },
+  {
+    "subject": "Building",
+    "datamodelname": "BuildingOperation",
+    "description": "Information on a given Building Operation"
+  },
+  {
+    "subject": "Building",
+    "datamodelname": "BuildingType",
+    "description": "This entity contains a harmonised description of a generic building type. This entity is associated with the vertical segments of smart home, smart cities, industry and related IoT applications. The building type includes a hierarchical structure that allows building types to be grouped in a flexible way. This data model comes from the original project GSMA IoT project, https://www.gsma.com/iot/iot-big-data/."
+  },
+  {
+    "subject": "Building",
+    "datamodelname": "VibrationsObserved",
+    "description": "The vibrations observed in a specific place."
+  },
+  {
+    "subject": "Consumption",
+    "datamodelname": "ConsumptionCost",
+    "description": "Information of energy consumed and its cost by consumption point"
+  },
+  {
+    "subject": "Consumption",
+    "datamodelname": "ConsumptionPoint",
+    "description": "Information on a given consumption point"
+  },
+  {
+    "subject": "Energy",
+    "datamodelname": "ACMeasurement",
+    "description": "The Data Model intended to measure the electrical energies consumed by an electrical system which uses an Alternating Current (AC) for a three-phase (L1, L2, L3) or single-phase (L) and neutral (N). It integrates the initial version of the data Modem [THREEPHASEMEASUREMENT], extended to also perform single-phase measurements. It includes attributes for various electrical measurements such as power, frequency, current and voltage."
+  },
+  {
+    "subject": "Energy",
+    "datamodelname": "InverterDevice",
+    "description": "The data model is intended to describe the mechanical, electrical characteristics of an Inverter according to DC - Direct Current Information supplied as input and AC - Alternating Current Information returned as output. Remark : This Data Model can be used directly as a main entity to describe the device [Inverter] or as a sub-entity of the Data Model {DEVICE] using a reference by the [refDevice] attribute."
+  },
+  {
+    "subject": "Energy",
+    "datamodelname": "SolarEnergy",
+    "description": "A Data Model for Solar Energy generation."
+  },
+  {
+    "subject": "Energy",
+    "datamodelname": "TechnicalCabinetDevice",
+    "description": "Technical Cabinet Device Data Model is intended to to describe the technical characteristics of the Device, designed to be placed in an urban or interurban environment. The main objective of these cabinets for this Data Model is to protect the electrical equipment necessary for the control, surveillance, reading and management of urban lighting, signaling, video and electrical distribution. The scope of use of some of these cabinets can extend to an additional protection for installations of modular apparatuses of telephony, data processing, meteorological stations, photo-voltaic stations, wind turbines stations, telecommunications, networks, data, bre Optics , etc. Remark : This Data Model can be used directly as a main entity to describe the device Technical Cabinet or as a sub-entity of the Data Model DEVICE using a reference by the refDevice attribute. It can also refer to the list of all the components it contains, with the refDeviceList attribute, using the Data Model 'DEVICE'"
+  },
+  {
+    "subject": "Energy",
+    "datamodelname": "ThreePhaseAcMeasurement",
+    "description": "An electrical measurement from a system that uses three phase alternating current."
+  },
+  {
+    "subject": "GBFS",
+    "datamodelname": "free_bike_status",
+    "description": "Describes the vehicles that are available for rent (as of v2.1-RC2). According to the Standard GBFS 2.2 Mapping of the Standard GBFS 2.2"
+  },
+  {
+    "subject": "GBFS",
+    "datamodelname": "gbfs",
+    "description": "Auto-discovery file that links to all of the other files published by the system. According to the Standard GBFS 2.2 Mapping of the Standard GBFS 2.2"
+  },
+  {
+    "subject": "GBFS",
+    "datamodelname": "gbfs_versions",
+    "description": "Lists all feed endpoints published according to version sof the GBFS documentation. (added in v1.1) According to the Standard GBFS 2.2 Mapping of the Standard GBFS 2.2"
+  },
+  {
+    "subject": "GBFS",
+    "datamodelname": "geofencing_zones",
+    "description": "Describes geofencing zones and their associated rules and attributes (added in v2.1-RC). According to the Standard GBFS 2.2 Mapping of the Standard GBFS 2.2"
+  },
+  {
+    "subject": "GBFS",
+    "datamodelname": "station_information",
+    "description": "Details including system operator, system location, year implemented, URL, contact info, time zone. According to the Standard GBFS 2.2 Mapping of the Standard GBFS 2.2"
+  },
+  {
+    "subject": "GBFS",
+    "datamodelname": "station_status",
+    "description": "Describes the capacity and rental availability of the station According to the Standard GBFS 2.2 Mapping of the Standard GBFS 2.2"
+  },
+  {
+    "subject": "GBFS",
+    "datamodelname": "system_alerts",
+    "description": "Describes ad-hoc changes to the system. According to the Standard GBFS 2.2 Mapping of the Standard GBFS 2.2"
+  },
+  {
+    "subject": "GBFS",
+    "datamodelname": "system_calendar",
+    "description": "Describes the operating calendar for a system. According to the Standard GBFS 2.2 Mapping of the Standard GBFS 2.2"
+  },
+  {
+    "subject": "GBFS",
+    "datamodelname": "system_hours",
+    "description": "Describes the system hours of operation. According to the Standard GBFS 2.2 Mapping of the Standard GBFS 2.2"
+  },
+  {
+    "subject": "GBFS",
+    "datamodelname": "system_information",
+    "description": "Details including system operator, system location, year implemented, URL, contact info, time zone. According to the Standard GBFS 2.2 Mapping of the Standard GBFS 2.2"
+  },
+  {
+    "subject": "GBFS",
+    "datamodelname": "system_pricing_plans",
+    "description": "Describes the pricing schemes of the system. According to the Standard GBFS 2.2 Mapping of the Standard GBFS 2.2"
+  },
+  {
+    "subject": "GBFS",
+    "datamodelname": "system_regions",
+    "description": "Describes regions for a system that is broken up by geographic or political region. According to the Standard GBFS 2.2 Mapping of the Standard GBFS 2.2"
+  },
+  {
+    "subject": "GBFS",
+    "datamodelname": "vehicle_types",
+    "description": "Describes the types of vehicles that System operator has available for rent (added in v2.1-RC). According to the Standard GBFS 2.2 Mapping of the Standard GBFS 2.2"
+  },
+  {
+    "subject": "OSLO",
+    "datamodelname": "BicycleParkingStationForecast",
+    "description": "Bicycle Parking Station Schema meeting Passenger Transport Hubs AP Schema specification"
+  },
+  {
+    "subject": "OSLO",
+    "datamodelname": "BicycleParkingStation",
+    "description": "Bicycle Parking Station Schema meeting Passenger Transport Hubs AP Schema specification"
+  },
+  {
+    "subject": "OSLO",
+    "datamodelname": "ResourceReportForecast",
+    "description": "Resource Report Forecast Schema meeting Passenger Transport Hubs AP Schema specification. A summary of the expectations of the resources connected to mobility services based on defined filters by the person requesting the report."
+  },
+  {
+    "subject": "OSLO",
+    "datamodelname": "ResourceReport",
+    "description": "Resource Report Schema meeting Passenger Transport Hubs AP Schema specification. A summary of resources connected to mobility services based on defined filters by the person requesting the report."
+  },
+  {
+    "subject": "Parking",
+    "datamodelname": "OffStreetParking",
+    "description": "Off street parking"
+  },
+  {
+    "subject": "Parking",
+    "datamodelname": "OnStreetParking",
+    "description": "A site, open space zone, on street, (metered or not) with direct access from a road, intended to park vehicles."
+  },
+  {
+    "subject": "Parking",
+    "datamodelname": "ParkingAccess",
+    "description": "Parking Access - TODO: Provide a complete Schema"
+  },
+  {
+    "subject": "Parking",
+    "datamodelname": "ParkingGroup",
+    "description": "Parking Group"
+  },
+  {
+    "subject": "Parking",
+    "datamodelname": "ParkingSpot",
+    "description": "A parking spot is an area well delimited where one vehicle can be parked."
+  },
+  {
+    "subject": "ParksAndGardens",
+    "datamodelname": "FlowerBed",
+    "description": "A garden plot in which flowers (or other plants) are grown. Usually you will find flower beds in parks, gardens, pedestrian areas or at big highway interchanges."
+  },
+  {
+    "subject": "ParksAndGardens",
+    "datamodelname": "Garden",
+    "description": "A garden is a distinguishable planned space, usually outdoors, set aside for the display, cultivation, and enjoyment of plants and other forms of nature."
+  },
+  {
+    "subject": "ParksAndGardens",
+    "datamodelname": "GreenspaceRecord",
+    "description": "This entity contains a harmonised description of the conditions recorded on a particular area or point inside a greenspace (flower bed, garden, etc.)."
+  },
+  {
+    "subject": "PointOfInterest",
+    "datamodelname": "Beach",
+    "description": "This entity contains a harmonised geographic description of a beach."
+  },
+  {
+    "subject": "PointOfInterest",
+    "datamodelname": "Museum",
+    "description": "A museum"
+  },
+  {
+    "subject": "PointOfInterest",
+    "datamodelname": "PointOfInterest",
+    "description": "This entity contains a harmonised geographic description of a Point of Interest"
+  },
+  {
+    "subject": "PointOfInterest",
+    "datamodelname": "Store",
+    "description": "This entity Type models stores/shops in the city."
+  },
+  {
+    "subject": "Ports",
+    "datamodelname": "BoatAuthorized",
+    "description": "The data model is intended to provide information on the boats authorized to operate within the port according to the ISO 8666 standard for Boat Category. This repository is created by type of category of boat (pleasure craft, trade, passengers, ...). For each type of category, a list of optional subtypes of category can be associated."
+  },
+  {
+    "subject": "Ports",
+    "datamodelname": "BoatPlacesAvailable",
+    "description": "The purpose of the data model is to provide information on the availability of mooring rings for boats in the port by category. The information received relates only to pleasure boats and excludes commercial and passenger transport boats. The information on the Spot categories for boats is taken from the ISO 8666 standard."
+  },
+  {
+    "subject": "Ports",
+    "datamodelname": "BoatPlacesPricing",
+    "description": "The purpose of the data model is to provide information on the pricing of mooring rings by category (length / Width). The information received relates only to pleasure boats and excludes commercial and passenger transport boats. The information on the Spot categories for boats is taken from the ISO 8666 standard."
+  },
+  {
+    "subject": "Ports",
+    "datamodelname": "SeaportFacilities",
+    "description": "The Data Model is intended to provide information about ports that can accommodate pleasure craft, commerce or passenger transport. It permit to represent the parameters of each port, its location, its mooring capacities and the free or paid services associated with it provided directly by the port or by professionals working on or near the port."
+  },
+  {
+    "subject": "S4BLDG",
+    "datamodelname": "Actuator",
+    "description": "An actuator is a mechanical device for moving or controlling a mechanism or system. An actuator takes energy, usually created by air, electricity, or liquid, and converts that into some kind of motion."
+  },
+  {
+    "subject": "S4BLDG",
+    "datamodelname": "AirToAirHeatRecovery",
+    "description": "An air-to-air heat recovery device employs a counter-flow heat exchanger between inbound and outbound air flow. It is typically used to transfer heat from warmer air in one chamber to cooler air in the second chamber (i.e., typically used to recover heat from the conditioned air being exhausted and the outside air being supplied to a building), resulting in energy savings from reduced heating (or cooling) requirements."
+  },
+  {
+    "subject": "S4BLDG",
+    "datamodelname": "Alarm",
+    "description": "An alarm is a device that signals the existence of a condition or situation that is outside the boundaries of normal expectation or that activates such a device. Alarms include the provision of break glass buttons and manual pull boxes that are used to activate alarms."
+  },
+  {
+    "subject": "S4BLDG",
+    "datamodelname": "AudioVisualAppliance",
+    "description": "An audio-visual appliance is a device that displays, captures, transmits, or receives audio or video. Audio-visual appliances may be fixed in place or may be able to be moved from one space to another. They may require an electrical supply that may be supplied either by an electrical circuit or provided from a local battery source. Audio-visual appliances may be connected to data circuits including specialist circuits for audio visual purposes only."
+  },
+  {
+    "subject": "S4BLDG",
+    "datamodelname": "Boiler",
+    "description": "A boiler is a closed, pressure-rated vessel in which water or other fluid is heated using an energy source such as natural gas, heating oil, or electricity. The fluid in the vessel is then circulated out of the boiler for use in various processes or heating applications."
+  },
+  {
+    "subject": "S4BLDG",
+    "datamodelname": "BuildingSpace",
+    "description": "An entity used to define the physical spaces of the building. A building space contains devices or building objects."
+  },
+  {
+    "subject": "S4BLDG",
+    "datamodelname": "Building",
+    "description": "A building represents a structure that provides shelter for its occupants or contents and stands in one place. The building is also used to provide a basic element within the spatial structure hierarchy for the components of a building project (together with site, storey, and space)."
+  },
+  {
+    "subject": "S4BLDG",
+    "datamodelname": "Burner",
+    "description": "A burner is a device that converts fuel into heat through combustion. It includes gas, oil, and wood burners."
+  },
+  {
+    "subject": "S4BLDG",
+    "datamodelname": "Chiller",
+    "description": "A chiller is a device used to remove heat from a liquid via a vapor-compression or absorption refrigeration cycle to cool a fluid, typically water or a mixture of water and glycol. The chilled fluid is then used to cool and dehumidify air in a building."
+  },
+  {
+    "subject": "S4BLDG",
+    "datamodelname": "Coil",
+    "description": "A coil is a device used to provide heat transfer between non-mixing media. A common example is a cooling coil, which utilizes a finned coil in which circulates chilled water, antifreeze, or refrigerant that is used to remove heat from air moving across the surface of the coil. A coil may be used either for heating or cooling purposes by placing a series of tubes (the coil) carrying a heating or cooling fluid into an airstream. The coil may be constructed from tubes bundled in a serpentine form or from finned tubes that give a extended heat transfer surface. Coils may also be used for non-airflow cases such as embedded in a floor slab."
+  },
+  {
+    "subject": "S4BLDG",
+    "datamodelname": "CommunicationAppliance",
+    "description": "A communications appliance transmits and receives electronic or digital information as data or sound. Communication appliances may be fixed in place or may be able to be moved from one space to another. Communication appliances require an electrical supply that may be supplied either by an electrical circuit or provided from a local battery source."
+  },
+  {
+    "subject": "S4BLDG",
+    "datamodelname": "Compressor",
+    "description": "A compressor is a device that compresses a fluid typically used in a refrigeration circuit."
+  },
+  {
+    "subject": "S4BLDG",
+    "datamodelname": "Condenser",
+    "description": "A condenser is a device that is used to dissipate heat, typically by condensing a substance such as a refrigerant from its gaseous to its liquid state."
+  },
+  {
+    "subject": "S4BLDG",
+    "datamodelname": "Controller",
+    "description": "A controller is a device that monitors inputs and controls outputs within a building automation system. A controller may be physical (having placement within a spatial structure) or logical (a software interface or aggregated within a programmable physical controller)."
+  },
+  {
+    "subject": "S4BLDG",
+    "datamodelname": "CooledBeam",
+    "description": "A cooled beam (or chilled beam) is a device typically used to cool air by circulating a fluid such as chilled water through exposed finned tubes above a space. Typically mounted overhead near or within a ceiling, the cooled beam uses convection to cool the space below it by acting as a heat sink for the naturally rising warm air of the space. Once cooled, the air naturally drops back to the floor where the cycle begins again."
+  },
+  {
+    "subject": "S4BLDG",
+    "datamodelname": "CoolingTower",
+    "description": "A cooling tower is a device which rejects heat to ambient air by circulating a fluid such as water through it to reduce its temperature by partial evaporation."
+  },
+  {
+    "subject": "S4BLDG",
+    "datamodelname": "Damper",
+    "description": "A damper typically participates in an HVAC duct distribution system and is used to control or modulate the flow of air."
+  },
+  {
+    "subject": "S4BLDG",
+    "datamodelname": "DuctSilencer",
+    "description": "A duct silencer is a device that is typically installed inside a duct distribution system for the purpose of reducing the noise levels from air movement, fan noise, etc. in the adjacent space or downstream of the duct silencer device."
+  },
+  {
+    "subject": "S4BLDG",
+    "datamodelname": "ElectricAppliance",
+    "description": "An electric appliance is a device intended for consumer usage that is powered by electricity. Electric appliances may be fixed in place or may be able to be moved from one space to another. Electric appliances require an electrical supply that may be supplied either by an electrical circuit or provided from a local battery source."
+  },
+  {
+    "subject": "S4BLDG",
+    "datamodelname": "ElectricFlowStorageDevice",
+    "description": "An electric flow storage device is a device in which electrical energy is stored and from which energy may be progressively released."
+  },
+  {
+    "subject": "S4BLDG",
+    "datamodelname": "ElectricGenerator",
+    "description": "An electric generator is an engine that is a machine for converting mechanical energy into electrical energy."
+  },
+  {
+    "subject": "S4BLDG",
+    "datamodelname": "ElectricMotor",
+    "description": "An electric motor is an engine that is a machine for converting electrical energy into mechanical energy."
+  },
+  {
+    "subject": "S4BLDG",
+    "datamodelname": "ElectricTimeControl",
+    "description": "An electric time control is a device that applies control to the provision or flow of electrical energy over time."
+  },
+  {
+    "subject": "S4BLDG",
+    "datamodelname": "Engine",
+    "description": "An engine is a device that converts fuel into mechanical energy through combustion."
+  },
+  {
+    "subject": "S4BLDG",
+    "datamodelname": "EvaporativeCooler",
+    "description": "An evaporative cooler is a device that cools air by saturating it with water vapor."
+  },
+  {
+    "subject": "S4BLDG",
+    "datamodelname": "Evaporator",
+    "description": "An evaporator is a device in which a liquid refrigerent is vaporized and absorbs heat from the surrounding fluid."
+  },
+  {
+    "subject": "S4BLDG",
+    "datamodelname": "Fan",
+    "description": "A fan is a device which imparts mechanical work on a gas. A typical usage of a fan is to induce airflow in a building services air distribution system."
+  },
+  {
+    "subject": "S4BLDG",
+    "datamodelname": "Filter",
+    "description": "A filter is an apparatus used to remove particulate or gaseous matter from fluids and gases."
+  },
+  {
+    "subject": "S4BLDG",
+    "datamodelname": "FireSuppressionTerminal",
+    "description": "A fire suppression terminal has the purpose of delivering a fluid (gas or liquid) that will suppress a fire. A fire suppression terminal provides for all forms of sprinkler, spreader and other form of terminal that is connected to a pipework system and intended to act in the role of suppressing a fire."
+  },
+  {
+    "subject": "S4BLDG",
+    "datamodelname": "FlowInstrument",
+    "description": "A flow instrument reads and displays the value of a particular property of a system at a point, or displays the difference in the value of a property between two points. Instrumentation is typically for the purpose of determining the value of the property at a point in time. It is not the purpose of an instrument to record or integrate the values over time (although they may be connected to recording devices that do perform such a function). This entity provides for all forms of mechanical flow instrument (thermometers, pressure gauges etc.) and electrical flow instruments (ammeters, voltmeters etc.)"
+  },
+  {
+    "subject": "S4BLDG",
+    "datamodelname": "FlowMeter",
+    "description": "A flow meter is a device that is used to measure the flow rate in a system."
+  },
+  {
+    "subject": "S4BLDG",
+    "datamodelname": "HeatExchanger",
+    "description": "A heat exchanger is a device used to provide heat transfer between non-mixing media such as plate and shell and tube heat exchangers. HeatExchanger is commonly used on water-side distribution systems to recover energy from a liquid to another liquid (typically water-based), whereas AirToAirHeatRecovery is commonly used on air-side distribution systems to recover energy from a gas to a gas (usually air)."
+  },
+  {
+    "subject": "S4BLDG",
+    "datamodelname": "Humidifier",
+    "description": "A humidifier is a device that adds moisture into the air."
+  },
+  {
+    "subject": "S4BLDG",
+    "datamodelname": "Interceptor",
+    "description": "An interceptor is a device designed and installed in order to separate and retain deleterious, hazardous or undesirable matter while permitting normal sewage or liquids to discharge into a collection system by gravity."
+  },
+  {
+    "subject": "S4BLDG",
+    "datamodelname": "Lamp",
+    "description": "A lamp is an artificial light source such as a light bulb or tube."
+  },
+  {
+    "subject": "S4BLDG",
+    "datamodelname": "MedicalDevice",
+    "description": "A medical device is attached to a medical piping system and operates upon medical gases to perform a specific function. Medical gases include medical air, medical vacuum, oxygen, carbon dioxide, nitrogen, and nitrous oxide."
+  },
+  {
+    "subject": "S4BLDG",
+    "datamodelname": "Outlet",
+    "description": "An outlet is a device installed at a point to receive one or more inserted plugs for electrical power or communications. Power outlets are commonly connected within a junction box; data outlets may be directly connected to a wall. For power outlets sharing the same circuit within a junction box, the ports should indicate the logical wiring relationship to the enclosing junction box, even though they may be physically connected to a cable going to another outlet, switch, or fixture."
+  },
+  {
+    "subject": "S4BLDG",
+    "datamodelname": "ProtectiveDeviceTrippingUnit",
+    "description": "A protective device tripping unit breaks an electrical circuit at a separate breaking unit when a stated electric current that passes through the unit is exceeded."
+  },
+  {
+    "subject": "S4BLDG",
+    "datamodelname": "ProtectiveDevice",
+    "description": "A protective device breaks an electrical circuit when a stated electric current that passes through it is exceeded. A protective device provides protection against electrical current only (not as a general protective device). It may be used to represent the complete set of elements including both the tripping unit and the breaking unit that provide the protection. This may be particularly useful at earlier stages of design where the approach to breaking the electrical supply may be determined but the method of tripping may not. Alternatively, this entity may be used to specifically represent the breaking unit alone (in which case the tripping unit will also be specifically identified). This entity is specific to dedicated protective devices and excludes electrical outlets that may have circuit protection."
+  },
+  {
+    "subject": "S4BLDG",
+    "datamodelname": "Pump",
+    "description": "A pump is a device which imparts mechanical work on fluids or slurries to move them through a channel or pipeline. A typical use of a pump is to circulate chilled water or heating hot water in a building services distribution system."
+  },
+  {
+    "subject": "S4BLDG",
+    "datamodelname": "SanitaryTerminal",
+    "description": "A sanitary terminal is a fixed appliance or terminal usually supplied with water and used for drinking, cleaning or foul water disposal or that is an item of equipment directly used with such an appliance or terminal."
+  },
+  {
+    "subject": "S4BLDG",
+    "datamodelname": "ShadingDevice",
+    "description": "Shading devices are purpose built devices to protect from the sunlight, from natural light, or screening them from view. Shading devices can form part of the facade or can be mounted inside the building, they can be fixed or operable."
+  },
+  {
+    "subject": "S4BLDG",
+    "datamodelname": "SolarDevice",
+    "description": "A solar device converts solar radiation into other energy such as electric current or thermal energy."
+  },
+  {
+    "subject": "S4BLDG",
+    "datamodelname": "SpaceHeater",
+    "description": "Space heaters utilize a combination of radiation and/or natural convection using a heating source such as electricity, steam or hot water to heat a limited space or area. Examples of space heaters include radiators, convectors, baseboard and finned-tube heaters. UnitaryEquipment should be used for packaged units supporting a combination of heating, cooling, and/or dehumidification; Coil should be used for coil-based floor heating."
+  },
+  {
+    "subject": "S4BLDG",
+    "datamodelname": "SwitchingDevice",
+    "description": "A switch is used in a cable distribution system (electrical circuit) to control or modulate the flow of electricity. Switches include those used for electrical power, communications, audio-visual, or other distribution system types as determined by the available ports."
+  },
+  {
+    "subject": "S4BLDG",
+    "datamodelname": "Tank",
+    "description": "A tank is a vessel or container in which a fluid or gas is stored for later use."
+  },
+  {
+    "subject": "S4BLDG",
+    "datamodelname": "Transformer",
+    "description": "A transformer is an inductive stationary device that transfers electrical energy from one circuit to another. Transformer is used to transform electric power; conversion of electric signals for other purposes is handled at other entities: Controller converts arbitrary signals, AudioVisualAppliance converts signals for audio or video streams, and CommunicationsAppliance converts signals for data or other communications usage."
+  },
+  {
+    "subject": "S4BLDG",
+    "datamodelname": "TransportElement",
+    "description": "A transport element is a generalization of all transport related objects that move people, animals or goods within a building or building complex. The TransportElement defines the occurrence of a transport element."
+  },
+  {
+    "subject": "S4BLDG",
+    "datamodelname": "TubeBundle",
+    "description": "A tube bundle is a device consisting of tubes and bundles of tubes used for heat transfer and contained typically within other energy conversion devices, such as a chiller or coil."
+  },
+  {
+    "subject": "S4BLDG",
+    "datamodelname": "UnitaryControlElement",
+    "description": "A unitary control element combines a number of control components into a single product, such as a thermostat or humidistat. A unitary control element provides a housing for an aggregation of control or electrical distribution elements that, in combination, perform a singular (unitary) purpose. Each item in the aggregation may have its own geometric representation and location."
+  },
+  {
+    "subject": "S4BLDG",
+    "datamodelname": "Valve",
+    "description": "A valve is used in a building services piping distribution system to control or modulate the flow of the fluid."
+  },
+  {
+    "subject": "S4BLDG",
+    "datamodelname": "VibrationIsolator",
+    "description": "A vibration isolator is a device used to minimize the effects of vibration transmissibility in a building."
+  },
+  {
+    "subject": "Streetlighting",
+    "datamodelname": "StreetlightControlCabinet",
+    "description": "A Streetlight control cabinet"
+  },
+  {
+    "subject": "Streetlighting",
+    "datamodelname": "StreetlightFeeder",
+    "description": "A streetlight control panel Data Model."
+  },
+  {
+    "subject": "Streetlighting",
+    "datamodelname": "StreetlightGroup",
+    "description": "A Street light group"
+  },
+  {
+    "subject": "Streetlighting",
+    "datamodelname": "StreetlightModel",
+    "description": "A Street light model"
+  },
+  {
+    "subject": "Streetlighting",
+    "datamodelname": "Streetlight",
+    "description": "A Street light"
+  },
+  {
+    "subject": "Transportation",
+    "datamodelname": "APDSObservation",
+    "description": "This entity models a particular observation of a set of ANPR camera. The Observation might be done with several ANPR cameras, but is limited to the observation of ONE vehicle. It implements the APDS data model https://www.allianceforparkingdatastandards.org/"
+  },
+  {
+    "subject": "Transportation",
+    "datamodelname": "AnonymousCommuterId",
+    "description": "Anonymized identifier for flow monitoring. Includes an origin and destiny property to map its path."
+  },
+  {
+    "subject": "Transportation",
+    "datamodelname": "AnprFlowObserved",
+    "description": "The data model represents an observation linked to the passing of a vehicle at a certain location and at a given time. This Data Model is based on the [dataModel.Transportation/ItemFlowObserved], extended with ANPR specific properties and links to the observation images."
+  },
+  {
+    "subject": "Transportation",
+    "datamodelname": "BikeHireDockingStation",
+    "description": "Bike Hire Docking Station"
+  },
+  {
+    "subject": "Transportation",
+    "datamodelname": "BikeLane",
+    "description": "A generic bike lane schema"
+  },
+  {
+    "subject": "Transportation",
+    "datamodelname": "CityWork",
+    "description": "The Data Model is a contextual description of urban works carried out on a road axis and which can impact individual (Cars, motorcycle, bicycles, .…) or common transport (Tram, Bus, subway). It contains a geographic representation making it possible to locate its work from a specific JSON Object and at a more global level (Road segment, Road, District, ...) in order to assess the potential impacts on the circulation. A GeoJSON object may represent a region of space (a Geometry), a spatially-bounded entity (a Feature), or a list of features (a Feature Collection). refer to the document geojson for more information about the modeling and the possible value."
+  },
+  {
+    "subject": "Transportation",
+    "datamodelname": "CrowdFlowObserved",
+    "description": "CrowdFlowObserved"
+  },
+  {
+    "subject": "Transportation",
+    "datamodelname": "EVChargingStation",
+    "description": "EV Charging Station"
+  },
+  {
+    "subject": "Transportation",
+    "datamodelname": "FareCollectionSystem",
+    "description": "A public transit fare collection system Data Model"
+  },
+  {
+    "subject": "Transportation",
+    "datamodelname": "FleetVehicleOperation",
+    "description": "This entity contains a harmonised description of a generic fleet vehicle operation such as a delivery, or a postal collection. This entity is primarily associated with the vertical segment of the transport and logistics but may also be used many other related IoT applications. This data model comes from the original project GSMA IoT project, https://www.gsma.com/iot/iot-big-data/."
+  },
+  {
+    "subject": "Transportation",
+    "datamodelname": "FleetVehicleStatus",
+    "description": "This entity contains a harmonised description of the status of a generic fleet vehicle. This entity is primarily associated with the vertical segment of the transport and logistics but may also be used many other related IoT applications. This data model comes from the original project GSMA IoT project, https://www.gsma.com/iot/iot-big-data/."
+  },
+  {
+    "subject": "Transportation",
+    "datamodelname": "FleetVehicle",
+    "description": "This entity contains a harmonised description of a generic fleet vehicle such as a delivery vehicle, an ambulance or a postal vehicle. This entity is primarily associated with the vertical segment of the transport and logistics but may also be used many other related IoT applications. This data model comes from the original project GSMA IoT project, https://www.gsma.com/iot/iot-big-data/."
+  },
+  {
+    "subject": "Transportation",
+    "datamodelname": "ItemFlowObserved",
+    "description": "The data model intended to measure an observation linked to the movement of an item at a certain location and over a given period. This Data Model proposes an evolution of two Data Model by merging them and integrating all the attributes of the initial version of [TrafficFlowObserved] and [CrowFlowObserved] and by extension any type of item that we want to analyze the movements. Attributes vehicleType and vehicleSubType are removed from the initial data Model in order to become generic itemType and itemSubType of possible values. (people, Type of vehicle, Type of boat, Type of plane, ...)."
+  },
+  {
+    "subject": "Transportation",
+    "datamodelname": "RestrictedTrafficArea",
+    "description": "An area of a city in which the traffic generated by cars or any other kind of vehicles is subjected to limitation."
+  },
+  {
+    "subject": "Transportation",
+    "datamodelname": "RestrictionException",
+    "description": "A Restriction Exception represents a particular case that specialise restriction reported in a Restricted Traffic Areas; for instance it could describe particular permissions applied to specific kind vehicles"
+  },
+  {
+    "subject": "Transportation",
+    "datamodelname": "RoadAccident",
+    "description": "A road accident description with causes and aftermath. First version developed in Synchronicity project"
+  },
+  {
+    "subject": "Transportation",
+    "datamodelname": "RoadSegment",
+    "description": "This entity contains a harmonised geographic and contextual description of a road segment. A collection of road segments are used to describe a Road."
+  },
+  {
+    "subject": "Transportation",
+    "datamodelname": "Road",
+    "description": "This entity contains a harmonised geographic and contextual description of a road."
+  },
+  {
+    "subject": "Transportation",
+    "datamodelname": "SpecialRestriction",
+    "description": "A Special Restriction represents a particular case that specialise restriction reported in a Restricted Traffic Areas; for instance it could describe particular restrictions applied to specific kind vehicles"
+  },
+  {
+    "subject": "Transportation",
+    "datamodelname": "TrafficFlowObserved",
+    "description": "An observation of traffic flow conditions at a certain place and time."
+  },
+  {
+    "subject": "Transportation",
+    "datamodelname": "TrafficViolation",
+    "description": "A Data Model for Traffic Violations registered and E-Challans generated in Cities."
+  },
+  {
+    "subject": "Transportation",
+    "datamodelname": "TransportStation",
+    "description": "The data model is a general description of urban stations (Metro, Bus, Tram, Heliport, ...) according to the GFTS standard https://developers.google.com/transit/gtfs/reference/ stopstxt, as well the detailed description of these (means of access, platform, assistance, ...)."
+  },
+  {
+    "subject": "Transportation",
+    "datamodelname": "VehicleFault",
+    "description": "This entity contains a harmonised description of a Vehicle Fault. This entity is primarily associated with the Automotive vertical segment but might also be relevant to Industry, Smart City, Agriculture and related IoT applications."
+  },
+  {
+    "subject": "Transportation",
+    "datamodelname": "VehicleModel",
+    "description": "This entity models a particular vehicle model, including all properties which are common to multiple vehicle instances belonging to such model."
+  },
+  {
+    "subject": "Transportation",
+    "datamodelname": "Vehicle",
+    "description": "This entity models a particular vehicle model, including all properties which are common to multiple vehicle instances belonging to such model."
+  },
+  {
+    "subject": "UrbanMobility",
+    "datamodelname": "ArrivalEstimation",
+    "description": "Arrival Estimation"
+  },
+  {
+    "subject": "UrbanMobility",
+    "datamodelname": "GtfsAccessPoint",
+    "description": "GTFS Access Point"
+  },
+  {
+    "subject": "UrbanMobility",
+    "datamodelname": "GtfsAgency",
+    "description": "GTFS Agency"
+  },
+  {
+    "subject": "UrbanMobility",
+    "datamodelname": "GtfsCalendarDateRule",
+    "description": "GTFS Calendar Date Rule"
+  },
+  {
+    "subject": "UrbanMobility",
+    "datamodelname": "GtfsCalendarRule",
+    "description": "Smart Data Models. GTFS Calendar Rule"
+  },
+  {
+    "subject": "UrbanMobility",
+    "datamodelname": "GtfsFrequency",
+    "description": "GTFS Frequency"
+  },
+  {
+    "subject": "UrbanMobility",
+    "datamodelname": "GtfsRoute",
+    "description": "GTFS Route"
+  },
+  {
+    "subject": "UrbanMobility",
+    "datamodelname": "GtfsService",
+    "description": "GTFS Service"
+  },
+  {
+    "subject": "UrbanMobility",
+    "datamodelname": "GtfsShape",
+    "description": "GTFS Shape"
+  },
+  {
+    "subject": "UrbanMobility",
+    "datamodelname": "GtfsStation",
+    "description": "GTFS Station"
+  },
+  {
+    "subject": "UrbanMobility",
+    "datamodelname": "GtfsStopTime",
+    "description": "GTFS Stop Time"
+  },
+  {
+    "subject": "UrbanMobility",
+    "datamodelname": "GtfsStop",
+    "description": "GTFS Stop"
+  },
+  {
+    "subject": "UrbanMobility",
+    "datamodelname": "GtfsTransferRule",
+    "description": "GTFS Transfer Rule"
+  },
+  {
+    "subject": "UrbanMobility",
+    "datamodelname": "GtfsTrip",
+    "description": "GTFS Trip"
+  },
+  {
+    "subject": "UrbanMobility",
+    "datamodelname": "PublicTransportRoute",
+    "description": "A generic public transport route data model"
+  },
+  {
+    "subject": "UrbanMobility",
+    "datamodelname": "PublicTransportStop",
+    "description": "A generic public transport stop"
+  },
+  {
+    "subject": "UrbanMobility",
+    "datamodelname": "TransitManagement",
+    "description": "A public transit system Data Model"
+  },
+  {
+    "subject": "WasteManagement",
+    "datamodelname": "WasteContainerIsle",
+    "description": "A waste container isle"
+  },
+  {
+    "subject": "WasteManagement",
+    "datamodelname": "WasteContainerModel",
+    "description": "A model of waste container which captures the static properties of a class of containers."
+  },
+  {
+    "subject": "WasteManagement",
+    "datamodelname": "WasteContainer",
+    "description": "A waste container"
+  },
+  {
+    "subject": "WasteManagement",
+    "datamodelname": "WasteObserved",
+    "description": "This entity models a single collection of Waste."
+  },
+  {
+    "subject": "Weather",
+    "datamodelname": "SeaConditions",
+    "description": "This entity contains a harmonised geographic description of sea conditions"
+  },
+  {
+    "subject": "Weather",
+    "datamodelname": "WeatherAlert",
+    "description": "A weather alert generated by a user or device in a given location"
+  },
+  {
+    "subject": "Weather",
+    "datamodelname": "WeatherForecast",
+    "description": "A harmonised description of a Weather Forecast"
+  },
+  {
+    "subject": "Weather",
+    "datamodelname": "WeatherObserved",
+    "description": "An observation of weather conditions at a certain place and time. This data model has been developed in cooperation with mobile operators and the GSMA."
+  },
+  {
+    "subject": "WifiNetwork",
+    "datamodelname": "AccessPoint",
+    "description": "This entity describes an Access Point which is a networking hardware that generates a wireless network and allows other Wi-Fi devices to connect to it"
+  },
+  {
+    "subject": "WifiNetwork",
+    "datamodelname": "WifiPointOfInterest",
+    "description": "This entity describes a Point of Interest that has a wireless network"
+  },
+  {
+    "subject": "ZEB",
+    "datamodelname": "AirConditionerTerminal",
+    "description": "Information on Air conditioner terminal (maker, model, serial number, etc.). notes appearing in the beginning of the README.md at the root of the data model directory"
+  },
+  {
+    "subject": "ZEB",
+    "datamodelname": "AreaEnvironmentForecast",
+    "description": "Information on AreaEnvironmentForecast(Area type, accuracy, simulation process, etc.). notes appearing in the beginning of the README.md at the root of the data model directory"
+  },
+  {
+    "subject": "ZEB",
+    "datamodelname": "Area",
+    "description": "Information on Area (Area type, height, space area, etc.). notes appearing in the beginning of the README.md at the root of the data model directory"
+  },
+  {
+    "subject": "ZEB",
+    "datamodelname": "Beacon",
+    "description": "Information on Beacon (maker, model, serial number, etc.). notes appearing in the beginning of the README.md at the root of the data model directory"
+  },
+  {
+    "subject": "ZEB",
+    "datamodelname": "BuildingZEB",
+    "description": "Information on Building of ZEB (Area, cnstruction type, height, etc.). notes appearing in the beginning of the README.md at the root of the data model directory"
+  },
+  {
+    "subject": "ZEB",
+    "datamodelname": "Column",
+    "description": "Information on a given Column of Building (Shape, thermalTransmission, volumetricSpecificHeat, etc.)."
+  },
+  {
+    "subject": "ZEB",
+    "datamodelname": "DeviceForecast",
+    "description": "Information on DeviceForecast (Accuracy, controlled property, forecast value, etc.). notes appearing in the beginning of the README.md at the root of the data model directory"
+  },
+  {
+    "subject": "ZEB",
+    "datamodelname": "Door",
+    "description": "Information on a given Door of Building (Shape, thermal transmission, door type, etc.) notes appearing in the beginning of the README.md at the root of the data model directory"
+  },
+  {
+    "subject": "ZEB",
+    "datamodelname": "Elevator",
+    "description": "Information on Elevator (maker, model, specification, etc.). notes appearing in the beginning of the README.md at the root of the data model directory"
+  },
+  {
+    "subject": "ZEB",
+    "datamodelname": "Equipment",
+    "description": "Information on Equipment (maker, model, serial number, etc.). notes appearing in the beginning of the README.md at the root of the data model directory"
+  },
+  {
+    "subject": "ZEB",
+    "datamodelname": "Fan",
+    "description": "Information on Fan (maker, model, specification, etc.). notes appearing in the beginning of the README.md at the root of the data model directory"
+  },
+  {
+    "subject": "ZEB",
+    "datamodelname": "GatewayController",
+    "description": "Information on Beacon (maker, model, serial number, etc.). notes appearing in the beginning of the README.md at the root of the data model directory"
+  },
+  {
+    "subject": "ZEB",
+    "datamodelname": "Glass",
+    "description": "Information on a given Glass of Building (Glass name, color, thermal conductivity, etc.) notes appearing in the beginning of the README.md at the root of the data model directory"
+  },
+  {
+    "subject": "ZEB",
+    "datamodelname": "IndoorAirConditioner",
+    "description": "Information on IndoorAirConditioner (maker, model, specification, etc.). notes appearing in the beginning of the README.md at the root of the data model directory"
+  },
+  {
+    "subject": "ZEB",
+    "datamodelname": "Lighting",
+    "description": "Information on Lighting (maker, model, specification, etc.). notes appearing in the beginning of the README.md at the root of the data model directory"
+  },
+  {
+    "subject": "ZEB",
+    "datamodelname": "MaterialLayer",
+    "description": "Information on a given MaterialLayer of Building (Shape, material name, thickness, etc.) notes appearing in the beginning of the README.md at the root of the data model directory"
+  },
+  {
+    "subject": "ZEB",
+    "datamodelname": "Material",
+    "description": "Information on a given Material of Building (Material name, color, thermal conductivity, etc.) notes appearing in the beginning of the README.md at the root of the data model directory"
+  },
+  {
+    "subject": "ZEB",
+    "datamodelname": "Opening",
+    "description": "Information on a given Opening of Building (Shape, surface, thickness, etc.) notes appearing in the beginning of the README.md at the root of the data model directory"
+  },
+  {
+    "subject": "ZEB",
+    "datamodelname": "OutdoorAirConditioner",
+    "description": "Information on OutdoorAirConditioner (maker, model, specification, etc.). notes appearing in the beginning of the README.md at the root of the data model directory"
+  },
+  {
+    "subject": "ZEB",
+    "datamodelname": "OutdoorAirTreatingUnit",
+    "description": "Information on OutdoorAirTreatingUnit (maker, model, specification, etc.). notes appearing in the beginning of the README.md at the root of the data model directory"
+  },
+  {
+    "subject": "ZEB",
+    "datamodelname": "Room",
+    "description": "Information on Room (Area type, height, level, etc.). notes appearing in the beginning of the README.md at the root of the data model directory"
+  },
+  {
+    "subject": "ZEB",
+    "datamodelname": "Sensor",
+    "description": "Information on Sensor (maker, model, serial number, etc.). notes appearing in the beginning of the README.md at the root of the data model directory"
+  },
+  {
+    "subject": "ZEB",
+    "datamodelname": "Slab",
+    "description": "Information on a given Slab of Building (Shape, thickness, slab type, etc.) notes appearing in the beginning of the README.md at the root of the data model directory"
+  },
+  {
+    "subject": "ZEB",
+    "datamodelname": "Stair",
+    "description": "Information on a given Stair of Building (Shape, steps, stair type, etc.) notes appearing in the beginning of the README.md at the root of the data model directory"
+  },
+  {
+    "subject": "ZEB",
+    "datamodelname": "Storey",
+    "description": "Information on Storey (Area, height, level, etc.). notes appearing in the beginning of the README.md at the root of the data model directory"
+  },
+  {
+    "subject": "ZEB",
+    "datamodelname": "TotalHeatExchanger",
+    "description": "Information on TotalHeatExchanger (maker, model, specification, etc.). notes appearing in the beginning of the README.md at the root of the data model directory"
+  },
+  {
+    "subject": "ZEB",
+    "datamodelname": "Wall",
+    "description": "Information on a given Wall of Building (Shape, thickness, wall type, etc.). notes appearing in the beginning of the README.md at the root of the data model directory"
+  },
+  {
+    "subject": "ZEB",
+    "datamodelname": "WaterHeater",
+    "description": "Information on WaterHeater (maker, model, specification, etc.). notes appearing in the beginning of the README.md at the root of the data model directory"
+  },
+  {
+    "subject": "ZEB",
+    "datamodelname": "Window",
+    "description": "Information on a given Window of Building (Shape, surface glass, thermalTransmission, etc.) notes appearing in the beginning of the README.md at the root of the data model directory"
+  }
+]

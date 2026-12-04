@@ -1,0 +1,13 @@
+{
+  "id": "urn:ngsi-ld:FishPopulation:1",
+  "type": "FishPopulation",
+  "description": "this entity defines a FishPopulation",
+  "fishRemoved": 0,
+  "initialNumber": 50,
+  "bodyMasse": 0,
+  "culturedIn": "urn:ngsi-ld:FishContainment:01",
+  "refSpecie": "urn:ngsi-ld:Specie:01",
+  "@context": [
+    "https://raw.githubusercontent.com/smart-data-models/dataModel.Aquaculture/master/context.jsonld"
+  ]
+}

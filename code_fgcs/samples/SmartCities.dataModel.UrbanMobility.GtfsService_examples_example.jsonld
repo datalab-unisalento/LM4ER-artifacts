@@ -1,0 +1,10 @@
+{
+  "id": "urn:ngsi-ld:Service:Malaga:LAB",
+  "type": "GtfsService",
+  "description": "Laborables",
+  "name": "LAB",
+  "operatedBy": "urn:ngsi-ld:GtfsAgency:Malaga_EMT",
+  "@context": [
+    "https://raw.githubusercontent.com/smart-data-models/dataModel.UrbanMobility/master/context.jsonld"
+  ]
+}

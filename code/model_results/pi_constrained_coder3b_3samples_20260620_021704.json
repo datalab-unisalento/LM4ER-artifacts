@@ -1,0 +1,35 @@
+[
+  {
+    "file": "./samples/SmartCities.dataModel.Building.BuildingOperation_examples_example.jsonld",
+    "wall": 1162.6676166057587,
+    "total_duration": 1162631350325,
+    "load_duration": 1063013998,
+    "prompt_eval_duration": 1097127104000,
+    "eval_duration": 64322673000,
+    "prompt_eval_count": 1589,
+    "eval_count": 25,
+    "response": "{\n  \"subject\": \"ParksAndGardens\",\n  \"datamodelname\": \"Garden\"\n}"
+  },
+  {
+    "file": "./samples/SmartCities.dataModel.Building.BuildingType_examples_example.jsonld",
+    "wall": 1025.2639338970184,
+    "total_duration": 1025217834105,
+    "load_duration": 1515609196,
+    "prompt_eval_duration": 977884610000,
+    "eval_duration": 45600395000,
+    "prompt_eval_count": 1428,
+    "eval_count": 20,
+    "response": "{\n  \"subject\": \"Building\",\n  \"datamodelname\": \"BuildingType\"\n}"
+  },
+  {
+    "file": "./samples/SmartCities.dataModel.Building.Building_examples_example.jsonld",
+    "wall": 1220.9572749137878,
+    "total_duration": 1220900245663,
+    "load_duration": 1385914926,
+    "prompt_eval_duration": 1167401242000,
+    "eval_duration": 51889107000,
+    "prompt_eval_count": 1651,
+    "eval_count": 19,
+    "response": "{\n  \"subject\": \"Building\",\n  \"datamodelname\": \"Building\"\n}"
+  }
+]

@@ -1,0 +1,57 @@
+[
+  {
+    "file": "./samples/SmartCities.dataModel.Building.BuildingOperation_examples_example.jsonld",
+    "wall": 478.2613151073456,
+    "total_duration": 478227468030,
+    "load_duration": 47496127141,
+    "prompt_eval_duration": 364279702000,
+    "eval_duration": 66379854999,
+    "prompt_eval_count": 731,
+    "eval_count": 49,
+    "response": "{\n  \"datamodelname\": \"BuildingOperationEntity\",\n  \"synonym_1\": \"Building Operation\",\n  \"synonym_2\": \"Air Conditioning Event\",\n  \"synonym_3\": \"Temperature Control Adjustment\"\n}"
+  },
+  {
+    "file": "./samples/SmartCities.dataModel.Building.BuildingType_examples_example.jsonld",
+    "wall": 220.1453812122345,
+    "total_duration": 220118893399,
+    "load_duration": 1471773248,
+    "prompt_eval_duration": 162034402000,
+    "eval_duration": 56525318000,
+    "prompt_eval_count": 570,
+    "eval_count": 49,
+    "response": "{\n  \"datamodelname\": \"BuildingType\",\n  \"synonym_1\": \"DomesticHouse\",\n  \"synonym_2\": \"ResidentialStructure\",\n  \"synonym_3\": \"HousingUnit\"\n}"
+  },
+  {
+    "file": "./samples/SmartCities.dataModel.Building.Building_examples_example.jsonld",
+    "wall": 311.4585564136505,
+    "total_duration": 311439955927,
+    "load_duration": 1215100967,
+    "prompt_eval_duration": 240651983000,
+    "eval_duration": 69505433000,
+    "prompt_eval_count": 793,
+    "eval_count": 48,
+    "response": "{\n  \"datamodelname\": \"Building Entity\",\n  \"synonym_1\": \"Office Block\",\n  \"synonym_2\": \"Building\",\n  \"synonym_3\": \"25 Walbrook Office\"\n}"
+  },
+  {
+    "file": "./samples/SmartCities.dataModel.Building.VibrationsObserved_examples_example.jsonld",
+    "wall": 189.8989086151123,
+    "total_duration": 189878274044,
+    "load_duration": 1505577096,
+    "prompt_eval_duration": 118243453000,
+    "eval_duration": 70047312000,
+    "prompt_eval_count": 455,
+    "eval_count": 61,
+    "response": "{\n  \"datamodelname\": \"VibrationsObservedModel\",\n  \"synonym_1\": \"Vibration Observation Sevilla\",\n  \"synonym_2\": \"Sevilla Vibration Data Point\",\n  \"synonym_3\": \"IMU-Station Seville Vib\"\n}"
+  },
+  {
+    "file": "./samples/SmartCities.dataModel.GBFS.free_bike_status_examples_example.jsonld",
+    "wall": 318.8592278957367,
+    "total_duration": 318839843768,
+    "load_duration": 1265337169,
+    "prompt_eval_duration": 249421784000,
+    "eval_duration": 68096179999,
+    "prompt_eval_count": 811,
+    "eval_count": 55,
+    "response": "{\n  \"datamodelname\": \"free_bike_status_model\",\n  \"synonym_1\": \"bike status model\",\n  \"synonym_2\": \"free bike location model\",\n  \"synonym_3\": \"e-bike availability model\"\n}"
+  }
+]

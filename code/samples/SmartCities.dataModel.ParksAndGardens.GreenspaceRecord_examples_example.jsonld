@@ -1,0 +1,19 @@
+{
+  "id": "urn:ngsi-ld:GreenspaceRecord:Santander-Garden-Piquio-Record-1",
+  "type": "GreenspaceRecord",
+  "dateObserved": "2019-01-15T12:00:00Z",
+  "location": {
+    "coordinates": [
+      -3.7836974,
+      43.4741091
+    ],
+    "type": "Point"
+  },
+  "refGreenspace": "urn:ngsi-ld:Greenspace:Santander-Garden-Piquio",
+  "soilMoistureVwc": 0.87,
+  "soilTemperature": 13,
+  "litterCoverage": 0.017,
+  "@context": [
+    "https://raw.githubusercontent.com/smart-data-models/dataModel.ParksAndGardens/master/context.jsonld"
+  ]
+}

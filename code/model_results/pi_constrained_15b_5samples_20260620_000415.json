@@ -1,0 +1,57 @@
+[
+  {
+    "file": "./samples/SmartCities.dataModel.Building.BuildingOperation_examples_example.jsonld",
+    "wall": 539.6052606105804,
+    "total_duration": 539557534444,
+    "load_duration": 1002042276,
+    "prompt_eval_duration": 506068283000,
+    "eval_duration": 32386765000,
+    "prompt_eval_count": 1589,
+    "eval_count": 20,
+    "response": "{\n  \"subject\": \"BuildingOperation\",\n  \"datamodelname\": \"Building\"\n}"
+  },
+  {
+    "file": "./samples/SmartCities.dataModel.Building.BuildingType_examples_example.jsonld",
+    "wall": 493.384863615036,
+    "total_duration": 493334704954,
+    "load_duration": 1553387060,
+    "prompt_eval_duration": 464898289000,
+    "eval_duration": 26656516000,
+    "prompt_eval_count": 1428,
+    "eval_count": 20,
+    "response": "{\n  \"subject\": \"BuildingType\",\n  \"datamodelname\": \"Building\"\n}"
+  },
+  {
+    "file": "./samples/SmartCities.dataModel.Building.Building_examples_example.jsonld",
+    "wall": 579.5086212158203,
+    "total_duration": 579458780268,
+    "load_duration": 1185198675,
+    "prompt_eval_duration": 548880093000,
+    "eval_duration": 29248653000,
+    "prompt_eval_count": 1651,
+    "eval_count": 19,
+    "response": "{\n  \"subject\": \"Building\",\n  \"datamodelname\": \"Building\"\n}"
+  },
+  {
+    "file": "./samples/SmartCities.dataModel.Building.VibrationsObserved_examples_example.jsonld",
+    "wall": 465.08235812187195,
+    "total_duration": 465029624711,
+    "load_duration": 1468906844,
+    "prompt_eval_duration": 423194025000,
+    "eval_duration": 40212195000,
+    "prompt_eval_count": 1313,
+    "eval_count": 27,
+    "response": "{\n  \"subject\": \"VibrationsObserved\",\n  \"datamodelname\": \"VibrationIsolator\"\n}"
+  },
+  {
+    "file": "./samples/SmartCities.dataModel.GBFS.free_bike_status_examples_example.jsonld",
+    "wall": 598.3565413951874,
+    "total_duration": 598317715273,
+    "load_duration": 1580803308,
+    "prompt_eval_duration": 562135719000,
+    "eval_duration": 34405517000,
+    "prompt_eval_count": 1669,
+    "eval_count": 25,
+    "response": "{\n  \"subject\": \"free_bike_status\",\n  \"datamodelname\": \"free_bike_status\"\n}"
+  }
+]

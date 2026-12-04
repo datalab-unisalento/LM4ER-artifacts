@@ -1,0 +1,122 @@
+[
+  {
+    "model": "qwen2.5:1.5b",
+    "response": "{\n  \"subject\": \"BuildingOperation\",\n  \"datamodelname\": \"Building\"\n}",
+    "total_duration": 31478393661,
+    "load_duration": 1039768143,
+    "prompt_eval_count": 1589,
+    "prompt_eval_duration": 1845401000,
+    "eval_count": 20,
+    "eval_duration": 28443965000,
+    "file": "./samples/SmartCities.dataModel.Building.BuildingOperation_examples_example.jsonld",
+    "wall_clock": 31.527525663375854
+  },
+  {
+    "model": "qwen2.5:1.5b",
+    "response": "{\n  \"subject\": \"BuildingType\",\n  \"datamodelname\": \"Building\"\n}",
+    "total_duration": 498356802071,
+    "load_duration": 1508956769,
+    "prompt_eval_count": 1428,
+    "prompt_eval_duration": 465067322000,
+    "eval_count": 20,
+    "eval_duration": 31576359000,
+    "file": "./samples/SmartCities.dataModel.Building.BuildingType_examples_example.jsonld",
+    "wall_clock": 498.4050178527832
+  },
+  {
+    "model": "qwen2.5:1.5b",
+    "response": "{\n  \"subject\": \"Building\",\n  \"datamodelname\": \"Building\"\n}",
+    "total_duration": 585218977162,
+    "load_duration": 1567191606,
+    "prompt_eval_count": 1651,
+    "prompt_eval_duration": 557075982000,
+    "eval_count": 19,
+    "eval_duration": 26417520000,
+    "file": "./samples/SmartCities.dataModel.Building.Building_examples_example.jsonld",
+    "wall_clock": 585.2475414276123
+  },
+  {
+    "model": "qwen2.5:1.5b",
+    "response": "{\n  \"subject\": \"VibrationsObserved\",\n  \"datamodelname\": \"VibrationIsolator\"\n}",
+    "total_duration": 455987914162,
+    "load_duration": 1391152041,
+    "prompt_eval_count": 1313,
+    "prompt_eval_duration": 420086737000,
+    "eval_count": 27,
+    "eval_duration": 34360828000,
+    "file": "./samples/SmartCities.dataModel.Building.VibrationsObserved_examples_example.jsonld",
+    "wall_clock": 456.03596115112305
+  },
+  {
+    "model": "qwen2.5:1.5b",
+    "response": "{\n  \"subject\": \"free_bike_status\",\n  \"datamodelname\": \"free_bike_status\"\n}",
+    "total_duration": 595603121893,
+    "load_duration": 1478589220,
+    "prompt_eval_count": 1669,
+    "prompt_eval_duration": 558005391000,
+    "eval_count": 25,
+    "eval_duration": 35966660000,
+    "file": "./samples/SmartCities.dataModel.GBFS.free_bike_status_examples_example.jsonld",
+    "wall_clock": 595.6546704769135
+  },
+  {
+    "model": "qwen2.5:1.5b",
+    "response": "{\n  \"subject\": \"GBFS\",\n  \"datamodelname\": \"gbfs\"\n}",
+    "total_duration": 437625358896,
+    "load_duration": 1277880320,
+    "prompt_eval_count": 1290,
+    "prompt_eval_duration": 408613038000,
+    "eval_count": 21,
+    "eval_duration": 27582294000,
+    "file": "./samples/SmartCities.dataModel.GBFS.gbfs_examples_example.jsonld",
+    "wall_clock": 437.6701328754425
+  },
+  {
+    "model": "qwen2.5:1.5b",
+    "response": "{\n  \"subject\": \"GBFS\",\n  \"datamodelname\": \"gbfs_versions\"\n}",
+    "total_duration": 459442930663,
+    "load_duration": 1413559189,
+    "prompt_eval_count": 1300,
+    "prompt_eval_duration": 429408271000,
+    "eval_count": 22,
+    "eval_duration": 28481962000,
+    "file": "./samples/SmartCities.dataModel.GBFS.gbfs_versions_examples_example.jsonld",
+    "wall_clock": 459.4914710521698
+  },
+  {
+    "model": "qwen2.5:1.5b",
+    "response": "{\n  \"subject\": \"geofencing_zones\",\n  \"datamodelname\": \"geofencing_zones\"\n}",
+    "total_duration": 609264687110,
+    "load_duration": 1377917796,
+    "prompt_eval_count": 1679,
+    "prompt_eval_duration": 566891531000,
+    "eval_count": 25,
+    "eval_duration": 40856734000,
+    "file": "./samples/SmartCities.dataModel.GBFS.geofencing_zones_examples_example.jsonld",
+    "wall_clock": 609.3222014904022
+  },
+  {
+    "model": "qwen2.5:1.5b",
+    "response": "{\n  \"subject\": \"StationInformation\",\n  \"datamodelname\": \"station_information\"\n}",
+    "total_duration": 529666224792,
+    "load_duration": 1344571516,
+    "prompt_eval_count": 1505,
+    "prompt_eval_duration": 498329375000,
+    "eval_count": 21,
+    "eval_duration": 29803758000,
+    "file": "./samples/SmartCities.dataModel.GBFS.station_information_examples_example.jsonld",
+    "wall_clock": 529.6963992118835
+  },
+  {
+    "model": "qwen2.5:1.5b",
+    "response": "{\n  \"subject\": \"StationStatus\",\n  \"datamodelname\": \"station_status\"\n}",
+    "total_duration": 561314777331,
+    "load_duration": 1524573994,
+    "prompt_eval_count": 1593,
+    "prompt_eval_duration": 530442035000,
+    "eval_count": 21,
+    "eval_duration": 29183123000,
+    "file": "./samples/SmartCities.dataModel.GBFS.station_status_examples_example.jsonld",
+    "wall_clock": 561.3391103744507
+  }
+]

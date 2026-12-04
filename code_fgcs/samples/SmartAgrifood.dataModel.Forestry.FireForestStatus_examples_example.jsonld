@@ -1,0 +1,27 @@
+{
+  "id": "urn:ngsi-ld:FireForestStatus:FireForestStatus-South-1",
+  "type": "FireForestStatus",
+  "description": "Status of the Ourense Forest (south)",
+  "dryLeavesDetected": 0.2,
+  "fireDetected": false,
+  "fireDetectedConfidence": 0.8,
+  "fireRiskIndex": 0.1,
+  "greenLeavesDetected": 0.5,
+  "litterCoverage": 0.6,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      42.206302,
+      -7.887465
+    ]
+  },
+  "name": "Ourense Forest - South",
+  "relativeHumidity": 0.7,
+  "smokeDetected": false,
+  "smokeDetectedConfidence": 0.9,
+  "soilTemperature": 25,
+  "@context": [
+    "https://uri.etsi.org/ngsi-ld/v1/ngsi-ld-core-context.jsonld",
+    "https://raw.githubusercontent.com/smart-data-models/dataModel.Forestry/master/context.jsonld"
+  ]
+}

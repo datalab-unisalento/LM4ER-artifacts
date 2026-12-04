@@ -1,0 +1,26 @@
+{
+  "id": "urn:ngsi-ld:FlowerBed:FlowerBed-345",
+  "type": "FlowerBed",
+  "address": {
+    "addressCountry": "Spain",
+    "streetAddress": "Paseo Zorrilla, 122",
+    "adressLocality": "Valladolid",
+    "type": "PostalAddress"
+  },
+  "category": [
+    "urbanTreeSpot"
+  ],
+  "dateLastWatering": "2017-03-31T08:00:00Z",
+  "nextWateringDeadline": "2017-05-31T08:00:00Z",
+  "depth": 0.3,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      -4.743187,
+      41.627999
+    ]
+  },
+  "@context": [
+    "https://raw.githubusercontent.com/smart-data-models/dataModel.ParksAndGardens/master/context.jsonld"
+  ]
+}

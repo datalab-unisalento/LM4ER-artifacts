@@ -1,0 +1,38 @@
+[
+  {
+    "model": "qwen2.5:0.5b",
+    "file": "../../resources/samples\\SmartCities.dataModel.Building.BuildingOperation_examples_example.jsonld",
+    "response": "{\n  \"subject\": \"Battery\",\n  \"datamodelname\": \"StorageBatteryDevice\",\n  \"explanation\": \"The Battery data model is the best match as it directly relates to the storage battery device, which is a key component in energy storage systems. It provides the necessary information about the battery's properties, such as its capacity, temperature, and usage.\"\n}",
+    "inference_time": 3.1602566242218018,
+    "prompt_token_count": 1350,
+    "response_token_count": 49,
+    "total_tokens": 1399
+  },
+  {
+    "model": "qwen2.5:0.5b",
+    "file": "../../resources/samples\\SmartCities.dataModel.Building.BuildingType_examples_example.jsonld",
+    "response": "{\n  \"subject\": \"Battery\",\n  \"datamodelname\": \"StorageBatteryDevice\",\n  \"explanation\": \"The Battery data model is the best match as it directly relates to the storage battery device, which is a key component in energy storage systems. It provides the necessary information about the battery's properties, such as its capacity, temperature, and usage.\"\n}",
+    "inference_time": 3.133314609527588,
+    "prompt_token_count": 1331,
+    "response_token_count": 49,
+    "total_tokens": 1380
+  },
+  {
+    "model": "qwen3:0.6b",
+    "file": "../../resources/samples\\SmartCities.dataModel.Building.BuildingOperation_examples_example.jsonld",
+    "response": "{\n  \"subject\": \"Battery\",\n  \"datamodelname\": \"StorageBatteryDevice\"\n}",
+    "inference_time": 2.8984248638153076,
+    "prompt_token_count": 1350,
+    "response_token_count": 6,
+    "total_tokens": 1356
+  },
+  {
+    "model": "qwen3:0.6b",
+    "file": "../../resources/samples\\SmartCities.dataModel.Building.BuildingType_examples_example.jsonld",
+    "response": "{\n  \"subject\": \"Battery\",\n  \"datamodelname\": \"StorageBatteryDevice\"\n}",
+    "inference_time": 2.9313457012176514,
+    "prompt_token_count": 1331,
+    "response_token_count": 6,
+    "total_tokens": 1337
+  }
+]

@@ -1,0 +1,52 @@
+{
+  "id": "did:enerconsumcost:2022-07-3325",
+  "type": "ConsumptionCost",
+  "year": "2022",
+  "month": "07",
+  "consumptionPoint": "did:consumpoint:EN04",
+  "energyConsumedAndCost": [
+    {
+      "id": "did:ener:ele:ESXXXXXXXXXXXXXXXXXXXX",
+      "energyType": "electricity",
+      "supplyName": "Electric Company, S.A.",
+      "energyConsumed": {
+        "measurementUnit": "KWH",
+        "value": 800.0
+      },
+      "totalCost": {
+        "currency": "EUR",
+        "value": 374.0
+      }
+    },
+    {
+      "id": "did:ener:gas:ESXXXXXXXXXXXXXXXXXXXX",
+      "energyType": "gas",
+      "supplyName": "Gas Company, S.A.",
+      "energyConsumed": {
+        "measurementUnit": "MTQ",
+        "value": 35.0
+      },
+      "totalCost": {
+        "currency": "EUR",
+        "value": 250.32
+      }
+    },
+    {
+      "id": "did:ener:wat:02060767",
+      "energyType": "water",
+      "supplyName": "Water Company",
+      "energyConsumed": {
+        "measurementUnit": "MTQ",
+        "value": 33.0
+      },
+      "totalCost": {
+        "currency": "EUR",
+        "value": 110.34
+      }
+    }
+  ],
+  "@context": [
+    "https://uri.etsi.org/ngsi-ld/v1/ngsi-ld-core-context.jsonld",
+    "https://raw.githubusercontent.com/smart-data-models/dataModel.Consumption/master/context.jsonld"
+  ]
+}

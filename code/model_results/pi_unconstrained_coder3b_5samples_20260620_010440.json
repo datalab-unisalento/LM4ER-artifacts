@@ -1,0 +1,57 @@
+[
+  {
+    "file": "./samples/SmartCities.dataModel.Building.BuildingOperation_examples_example.jsonld",
+    "wall": 631.9410872459412,
+    "total_duration": 631912132938,
+    "load_duration": 47292419655,
+    "prompt_eval_duration": 469147311000,
+    "eval_duration": 115437540000,
+    "prompt_eval_count": 731,
+    "eval_count": 51,
+    "response": "{\n  \"datamodelname\": \"BuildingOperation\",\n  \"synonym_1\": \"Air Conditioning Event\",\n  \"synonym_2\": \"Operational Change in Building\",\n  \"synonym_3\": \"Temperature Adjustment Procedure\"\n}"
+  },
+  {
+    "file": "./samples/SmartCities.dataModel.Building.BuildingType_examples_example.jsonld",
+    "wall": 443.8293900489807,
+    "total_duration": 443796824399,
+    "load_duration": 1433493664,
+    "prompt_eval_duration": 337513561000,
+    "eval_duration": 104686307000,
+    "prompt_eval_count": 570,
+    "eval_count": 49,
+    "response": "{\n  \"datamodelname\": \"BuildingType\",\n  \"synonym_1\": \"ResidentialStructure\",\n  \"synonym_2\": \"DwellingType\",\n  \"synonym_3\": \"HouseTemplate\"\n}"
+  },
+  {
+    "file": "./samples/SmartCities.dataModel.Building.Building_examples_example.jsonld",
+    "wall": 593.7507274150848,
+    "total_duration": 593724754494,
+    "load_duration": 1538734578,
+    "prompt_eval_duration": 502516067000,
+    "eval_duration": 89573274000,
+    "prompt_eval_count": 793,
+    "eval_count": 45,
+    "response": "{\n  \"datamodelname\": \"Building\",\n  \"synonym_1\": \"OfficeBuilding\",\n  \"synonym_2\": \"CommercialStructure\",\n  \"synonym_3\": \"OfficeSpace\"\n}"
+  },
+  {
+    "file": "./samples/SmartCities.dataModel.Building.VibrationsObserved_examples_example.jsonld",
+    "wall": 385.0566101074219,
+    "total_duration": 385036116597,
+    "load_duration": 1266143977,
+    "prompt_eval_duration": 259727768000,
+    "eval_duration": 123957308000,
+    "prompt_eval_count": 455,
+    "eval_count": 55,
+    "response": "{\n  \"datamodelname\": \"VibrationsObservation\",\n  \"synonym_1\": \"SevillaVibrationData\",\n  \"synonym_2\": \"BuildingVibrationsRecord\",\n  \"synonym_3\": \"SensorReading\"\n}"
+  },
+  {
+    "file": "./samples/SmartCities.dataModel.GBFS.free_bike_status_examples_example.jsonld",
+    "wall": 622.9609639644623,
+    "total_duration": 622937287280,
+    "load_duration": 1247568935,
+    "prompt_eval_duration": 500442144000,
+    "eval_duration": 121182838000,
+    "prompt_eval_count": 811,
+    "eval_count": 52,
+    "response": "{\n  \"datamodelname\": \"FreeBikeStatus\",\n  \"synonym_1\": \"PublicBicycleStatus\",\n  \"synonym_2\": \"RentalStationStatus\",\n  \"synonym_3\": \"VehicleAvailability\"\n}"
+  }
+]

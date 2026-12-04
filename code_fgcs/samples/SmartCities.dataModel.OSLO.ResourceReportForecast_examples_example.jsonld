@@ -1,0 +1,40 @@
+{
+  "id": "http://example.org/resourcereport/1",
+  "type": "ResourceReportForecast",
+  "ResourceReport.actuator": {
+    "type": "ActuatorType",
+    "ActuatorType.preferredLabel": "human"
+  },
+  "ResourceReport.location": {
+    "object": "https://blue-bike.be/stations/141"
+  },
+  "ResourceReport.meansOfTransport": {
+    "type": "MeansOfTransport",
+    "MeansOfTransport.preferredLabel": "bicycle"
+  },
+  "ResourceReport.number": 5,
+  "ResourceReport.service": {
+    "object": "https://blue-bike.be/#me"
+  },
+  "ResourceReport.status": {
+    "type": "ResourceStatus",
+    "ResourceStatus.preferredLabel": "available"
+  },
+  "ResourceReport.type": {
+    "type": "ResourceType",
+    "ResourceType.preferredLabel": "vehicle"
+  },
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      3.313743,
+      50.855703
+    ]
+  },
+  "validFrom": "2022-05-07T06:43:37Z",
+  "validTo": "2022-05-07T07:43:37Z",
+  "@context": [
+    "https://uri.etsi.org/ngsi-ld/v1/ngsi-ld-core-context.jsonld",
+    "https://raw.githubusercontent.com/smart-data-models/dataModel.OSLO/master/context.jsonld"
+  ]
+}
