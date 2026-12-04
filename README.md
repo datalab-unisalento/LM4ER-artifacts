@@ -13,39 +13,52 @@ The study reports two benchmarks:
   constrained and unconstrained protocols.
 
 The two benchmarks use different SDM snapshots and are not directly
-comparable in absolute numbers.
+comparable in absolute numbers. Raw results for the 263-entity workstation
+runs of Benchmark A are not included in this release.
 
 ## Layout
 
 ```
-code/        Ollama-based experiments (Benchmark B: 228 entities)
-code_fgcs/   Edge-device experiment drivers and results (Raspberry Pi 4, BeagleBone AI-64)
+code/
+  benchmark_b/                 Ollama experiments (workstation, 228 entities)
+    LM4ER_ollama.py            inference, local Ollama models
+    LM4ER_ollamaLarge.py       inference, large models
+    LM4ER_commercial.py        hosted models (needs API keys in .env)
+    similarity_baseline.py     TF-IDF and dense-retrieval baselines
+    fetch_sdm_descriptions.py  SDM description retrieval helper
+    run.sh, runLarge.sh        experiment drivers
+    downloadOllamaModels*.sh   model pulls
+  benchmark_a_edge/            edge-device drivers (Raspberry Pi 4, BeagleBone AI-64, Jetson)
+    run_pi_experiments.py
+    run_beaglebone_experiments.py
+    run_jetson_comparison_experiments.py
+    earlier_versions/          earlier edge scripts, kept for reference
+analysis/
+  notebooks/                   result analysis notebooks
+data/
+  sdm_samples/
+    benchmark_a_263/           SDM entities used in Benchmark A
+    benchmark_b_228/           SDM entities used in Benchmark B
+  results/
+    benchmark_b/
+      workstation/             raw results, Ollama runs and commercial runs
+      early_runs_2025/         earlier runs and baseline outputs
+    benchmark_a_edge/          raw results from the edge devices
+prompts/
+  shared/                      prompt templates used by both benchmarks
+  benchmark_a/                 selected prompts, Benchmark A
+  benchmark_b/                 selected prompts, Benchmark B
 ```
 
-Inside `code/`:
-
-- `LM4ER_ollama.py`, `LM4ER_ollamaLarge.py`: inference scripts for local Ollama models.
-- `LM4ER_commercial.py`: runner for hosted models (requires API keys in `.env`).
-- `similarity_baseline.py`: TF-IDF and dense-retrieval baselines.
-- `prompts/`, `prompts_selected/`: prompt templates.
-- `samples/`: SDM entity samples.
-- `model_results*/`: raw result files (JSON), one folder per run batch.
-  The workstation result files cover the 228-entity set. Raw results for the
-  263-entity Benchmark A workstation runs are not included in this release.
-- `run*.sh`, `run_*.py`: experiment drivers.
-
-Inside `code_fgcs/`:
-
-- `run_pi_experiments.py`, `run_beaglebone_experiments.py`, `run_jetson_comparison_experiments.py`: edge-device drivers.
-- `prompts/`, `prompts_selected/`, `samples/`: prompts and samples.
-- `model_results/`: edge-device result files.
+Paths in the scripts are relative to the folder each script lives in, so run
+them from that folder (for example `cd code/benchmark_b && python LM4ER_ollama.py`).
 
 ## Setup
 
 ```bash
 python3 -m venv venv && . venv/bin/activate
-pip install -r code/requirements.txt
-cp code/.env.example code/.env     # only for hosted models; fill in your own keys
+pip install -r requirements.txt
+cp .env.example .env     # only for hosted models; fill in your own keys
 ```
 
 Local runs use [Ollama](https://ollama.com). Pull each model tag with
@@ -55,7 +68,7 @@ Local runs use [Ollama](https://ollama.com). Pull each model tag with
 
 - Result file names carry the run timestamp (`YYYYMMDD_HHMMSS`).
 - API keys are not stored in this repository. `.env` files are excluded;
-  `code/.env.example` lists the variables expected.
+  `.env.example` lists the variables expected.
 - Local virtual environments and experiment logs are not included.
 
 ## License
