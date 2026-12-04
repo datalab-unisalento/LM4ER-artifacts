@@ -18,8 +18,8 @@ comparable in absolute numbers.
 ## Layout
 
 ```
-code/        Ollama-based experiments (Benchmark B and the workstation runs of Benchmark A)
-code_fgcs/   Experiment drivers and results for the edge devices (Benchmark A)
+code/        Ollama-based experiments (Benchmark B: 228 entities)
+code_fgcs/   Edge-device experiment drivers and results (Raspberry Pi 4, BeagleBone AI-64)
 ```
 
 Inside `code/`:
