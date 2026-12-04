@@ -30,6 +30,8 @@ Inside `code/`:
 - `prompts/`, `prompts_selected/`: prompt templates.
 - `samples/`: SDM entity samples.
 - `model_results*/`: raw result files (JSON), one folder per run batch.
+  The workstation result files cover the 228-entity set. Raw results for the
+  263-entity Benchmark A workstation runs are not included in this release.
 - `run*.sh`, `run_*.py`: experiment drivers.
 
 Inside `code_fgcs/`:
