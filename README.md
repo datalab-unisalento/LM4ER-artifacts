@@ -53,6 +53,24 @@ prompts/
 Paths in the scripts are relative to the folder each script lives in, so run
 them from that folder (for example `cd code/benchmark_b && python LM4ER_ollama.py`).
 
+## Prompts
+
+| File | Used for | Where |
+|---|---|---|
+| `prompts/benchmark_a/identify_subject_datamodelname_from_list.md` | Constrained classification, Benchmark A (Listing "Constrained SDM Classification Prompt") | paper |
+| `prompts/benchmark_a/infer_datamodelname.md` | Unconstrained classification, Benchmark A (Listing "Unconstrained DM Inference Prompt") | paper |
+| `prompts/benchmark_a/subject_datamodelnames.md` | Subject and DM list injected into the constrained prompt, Benchmark A (263 DMs) | paper |
+| `prompts/benchmark_b/identify_subject_datamodelname_from_list.md` | Constrained classification, Benchmark B (identical to the Benchmark A file) | paper |
+| `prompts/benchmark_b/infer_datamodelname.md` | Unconstrained classification with three synonyms, Benchmark B | paper |
+| `prompts/benchmark_b/subject_datamodelnames.md` | Subject and DM list injected into the constrained prompt, Benchmark B (216 pairs) | paper |
+| `prompts/shared/subject_datamodelnames_list*.json`, `sdm_official_repos.json` | Catalogue and repository metadata used by `fetch_sdm_descriptions.py` and the scripts | paper (data) |
+| `prompts/shared/prompt1_explain.md`, `prompt2.0.md`, `prompt2.1.md`, `prompt_noExplianPersona.md`, `prompt_datamodenames.md`, `few_shot_examples*.md` | Earlier prompt variants (Nov 2025 runs in `data/results/benchmark_b/early_runs_2025/`) | not in the paper |
+| `prompts/benchmark_a/translate_entity_to_*.md`, `prompts/benchmark_b/translate_entity_to_*.md` | Entity translation prompts, not used by any script or reported result | not in the paper |
+
+The paper's two prompt listings are the constrained and unconstrained prompts
+of Benchmark A. The Benchmark B unconstrained prompt is the synonym variant
+in `prompts/benchmark_b/infer_datamodelname.md`.
+
 ## Setup
 
 ```bash
