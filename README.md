@@ -97,5 +97,6 @@ The article that uses these artifacts is on arXiv:
 
 ## License
 
-No license has been chosen yet. Until one is added, all rights are reserved
-by the authors.
+- **Code** (`code/`, `analysis/`, and the scripts in the root): MIT License, see `LICENSE`.
+- **Data and results** (`data/results/`, derived tables and prompts): Creative Commons Attribution 4.0 International (CC BY 4.0), see `LICENSE-DATA.txt`.
+- **SDM samples** (`data/sdm_samples/`): these are copies of Smart Data Models and keep the licences of the Smart Data Models repository (https://github.com/smart-data-models). Check the licence file of each model before reuse.
