@@ -13,8 +13,12 @@ The study reports two benchmarks:
   constrained and unconstrained protocols.
 
 The two benchmarks use different SDM snapshots and are not directly
-comparable in absolute numbers. Raw results for the 263-entity workstation
-runs of Benchmark A are not included in this release.
+comparable in absolute numbers.
+
+Benchmark A: the 263 input entities, the prompts and the workstation driver
+are included, so the workstation runs can be repeated with Ollama. The raw
+outputs of the original 263-entity workstation runs are not included; the
+edge-device outputs are (`data/results/benchmark_a_edge/`).
 
 ## Layout
 
@@ -28,6 +32,7 @@ code/
     fetch_sdm_descriptions.py  SDM description retrieval helper
     run.sh, runLarge.sh        experiment drivers
     downloadOllamaModels*.sh   model pulls
+  benchmark_a_workstation/     Ollama driver for Benchmark A (263 entities, 21 models)
   benchmark_a_edge/            edge-device drivers (Raspberry Pi 4, BeagleBone AI-64, Jetson)
     run_pi_experiments.py
     run_beaglebone_experiments.py
@@ -52,6 +57,18 @@ prompts/
 
 Paths in the scripts are relative to the folder each script lives in, so run
 them from that folder (for example `cd code/benchmark_b && python LM4ER_ollama.py`).
+
+## Reproducing Benchmark A on a workstation
+
+```bash
+cd code/benchmark_a_workstation
+python LM4ER_ollama_benchmark_a.py                       # 21 models x 263 entities
+python LM4ER_ollama_benchmark_a.py --models qwen2.5:0.5b --limit 2 --output-dir /tmp/test   # quick check
+```
+
+Pull each model tag first (`ollama pull <tag>`). Outputs go to
+`data/results/benchmark_a/workstation/model_results/` unless `--output-dir` is given.
+Outputs of the original runs are not in this release, so reruns can differ from the paper.
 
 ## Prompts
 
