@@ -89,6 +89,12 @@ Local runs use [Ollama](https://ollama.com). Pull each model tag with
   `.env.example` lists the variables expected.
 - Local virtual environments and experiment logs are not included.
 
+## Citation
+
+The article that uses these artifacts is on arXiv:
+[arXiv:2612.07299](https://arxiv.org/abs/2612.07299), DOI
+[10.48550/arXiv.2612.07299](https://doi.org/10.48550/arXiv.2612.07299).
+
 ## License
 
 No license has been chosen yet. Until one is added, all rights are reserved
