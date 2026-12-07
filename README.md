@@ -112,6 +112,11 @@ The article that uses these artifacts is on arXiv:
 [arXiv:2612.07299](https://arxiv.org/abs/2612.07299), DOI
 [10.48550/arXiv.2612.07299](https://doi.org/10.48550/arXiv.2612.07299).
 
+## Archive
+
+Snapshot of this repository, archived on Zenodo: [10.5281/zenodo.24943006](https://doi.org/10.5281/zenodo.24943006)
+(commit 7592d3e).
+
 ## License
 
 - **Code** (`code/`, `analysis/`, and the scripts in the root): MIT License, see `LICENSE`.
